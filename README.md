@@ -75,10 +75,7 @@ python Quanlygara.py
 
 ## Hướng dẫn sử dụng
 
-1. Đăng nhập:
-- Username: LONG
-- Password: 0
-
+1. Đăng nhập: Người dùng tự thêm mật khẩu và tài khoản vào microsoft sql server
 2. Các chức năng chính:
 - Tiếp nhận xe: Quản lý phiếu tiếp nhận xe
 - Sửa chữa: Quản lý phiếu sửa chữa và phụ tùng
@@ -91,3 +88,4 @@ python Quanlygara.py
 ## Hỗ trợ
 
 Nếu có vấn đề hoặc cần hỗ trợ, vui lòng tạo issue trên repository. 
+
